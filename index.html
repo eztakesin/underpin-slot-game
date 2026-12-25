@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Underpin Slot Game — 3×3</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="machine">
+  <h1>🎰 Underpin Slots</h1>
+  <p class="subtitle">3×3 · 5 paylines · rows + diagonals</p>
+
+  <section class="reels" id="reels" aria-label="Slot reels">
+    <!-- 3 reel columns × 3 rows, filled by js/slot-machine.js -->
+  </section>
+
+  <p class="message" id="message" role="status">Place your bet and spin!</p>
+
+  <section class="controls">
+    <div class="stat"><span>Balance</span><strong id="balance">1,000</strong></div>
+    <div class="bet-control">
+      <button id="bet-down" aria-label="Decrease bet">−</button>
+      <div class="stat"><span>Bet</span><strong id="bet">25</strong></div>
+      <button id="bet-up" aria-label="Increase bet">+</button>
+    </div>
+    <div class="stat"><span>Win</span><strong id="win">0</strong></div>
+  </section>
+
+  <button id="spin" class="spin">SPIN</button>
+  <button id="refill" class="refill" hidden>Refill 1,000 credits</button>
+
+  <section class="panel">
+    <h2>Paytable <small>(× bet, 3 of a kind on a payline)</small></h2>
+    <ul class="paytable" id="paytable"></ul>
+    <p class="note">Any two 🍒 on a payline pays ×2.</p>
+  </section>
+
+  <section class="panel stats">
+    <span>Spins: <strong id="stat-spins">0</strong></span>
+    <span>Biggest win: <strong id="stat-biggest">0</strong></span>
+    <span>Last: <strong id="stat-last">—</strong></span>
+  </section>
+
+  <footer>Built for the Underpin Services assignment · <a href="https://github.com/eztakesin/underpin-slot-game">source</a></footer>
+</main>
+<script type="module" src="js/slot-machine.js"></script>
+</body>
+</html>
